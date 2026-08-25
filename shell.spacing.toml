@@ -1,0 +1,25 @@
+scale = 1.0
+scale-with-font = true
+
+xxs  = 2
+xs   = 4
+sm   = 4
+md   = 8
+lg   = 8
+xl   = 12
+xxl  = 12
+xxxl = 16
+huge = 20
+
+control-gap       = 8
+control-padding-x = 12
+control-padding-y = 8
+input-padding-y   = 8
+control-height    = 32
+popup-row-height  = 32
+row-gap           = 8
+row-padding-x     = 12
+label-gap         = 4
+panel-gap         = 16
+panel-padding     = 16
+popup-padding     = 12

@@ -1,0 +1,6 @@
+background       = "#1A211B"
+background-alpha = 0.98
+text             = "#F4EEDC"
+border           = "#303A31"
+border-alpha     = 1.0
+border-width     = 1
