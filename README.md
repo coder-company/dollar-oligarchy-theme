@@ -1,6 +1,9 @@
-# $OLIGARCHY
+# $OLIGARCHY — Money-Coded Omarchy Theme
 
-Your free Omarchy theme, brought to you by unreasonable amounts of money.
+A dark, money-coded Omarchy theme for Arch Linux and Hyprland, with custom
+Shell, terminal, Neovim, and btop colors plus nine 4K US-dollar wallpapers.
+Your free operating-system theme, brought to you by unreasonable amounts of
+money.
 
 ![Dollar Oligarchy desktop preview](preview.png)
 
